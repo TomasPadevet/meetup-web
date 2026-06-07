@@ -121,22 +121,6 @@ export default async function MentorGrid() {
                     </p>
                   </div>
 
-                  {/* Topics */}
-                  <div className="flex flex-wrap gap-1.5">
-                    {mentor.topics?.map((topic: string) => (
-                      <span
-                        key={topic}
-                        className="text-xs px-2.5 py-1 rounded-full"
-                        style={{
-                          background: "rgba(96,199,15,0.12)",
-                          color: "var(--green)",
-                        }}
-                      >
-                        {topic}
-                      </span>
-                    ))}
-                  </div>
-
                   {/* Seat indicators */}
                   <div
                     className="pt-3 border-t space-y-2"
