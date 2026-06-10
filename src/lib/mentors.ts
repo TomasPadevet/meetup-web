@@ -5,7 +5,7 @@ export type Mentor = {
   bio: string
   topics: string[]
   photo_url: string | null
-  linkedin_url: string | null
+  linkedin_url?: string | null
   order: number
 }
 
